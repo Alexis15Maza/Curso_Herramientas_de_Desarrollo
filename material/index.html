@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xiaomi Store | Innovación para todos</title>
+    <style>
+        :root {
+            --xiaomi-orange: #ff6700;
+            --dark-gray: #333333;
+            --bg-light: #f4f4f4;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--dark-gray);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: var(--xiaomi-orange);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: var(--xiaomi-orange); }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?q=80&w=1200') center/cover;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h2 { font-size: 2.5rem; margin-bottom: 10px; }
+
+        /* Grid de Productos */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            border-left: 5px solid var(--xiaomi-orange);
+            padding-left: 15px;
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        /* Cards */
+        .card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+            background: #fff;
+            padding: 20px;
+        }
+
+        .info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .category {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: #888;
+            letter-spacing: 1px;
+        }
+
+        .price {
+            display: block;
+            font-size: 1.4rem;
+            color: var(--xiaomi-orange);
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .btn-buy {
+            background: var(--xiaomi-orange);
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            transition: opacity 0.3s;
+        }
+
+        .btn-buy:hover { opacity: 0.9; }
+
+        footer {
+            background: var(--dark-gray);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">MI <span>Xiaomi Center</span></div>
+    <nav>
+        <a href="#celulares">Celulares</a>
+        <a href="#relojes">Smartwatches</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Tecnología de Vanguardia 2026</h2>
+    <p>Solo lo mejor de Xiaomi en tu muñeca y en tus manos.</p>
+</section>
+
+<div class="container">
+    
+    <h2 id="celulares" class="section-title">Smartphones Flagship</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="img/1000331223.webp" alt="Xiaomi 15 Ultra">
+            <div class="info">
+                <span class="category">Gama Ultra</span>
+                <h3>Xiaomi 15 Ultra</h3>
+                <p>Cámara Leica de 1 pulgada y Snapdragon 8 Elite.</p>
+                <span class="price">$1,299.00</span>
+                <button class="btn-buy">Ver Detalles</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="img/2676267.webp" alt="Xiaomi 14T Pro">
+            <div class="info">
+                <span class="category">Gama Alta</span>
+                <h3>Xiaomi 14T Pro</h3>
+                <p>Carga de 120W y fotografía nocturna avanzada.</p>
+                <span class="price">$799.00</span>
+                <button class="btn-buy">Ver Detalles</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="img/feaec38ecec0a98137c68a49877e1b70.jpg" alt="Redmi Note 13 Pro+">
+            <div class="info">
+                <span class="category">Calidad/Precio</span>
+                <h3>Redmi Note 13 Pro+</h3>
+                <p>200MP y resistencia al agua IP68.</p>
+                <span class="price">$450.00</span>
+                <button class="btn-buy">Ver Detalles</button>
+            </div>
+        </div>
+    </div>
+
+    <h2 id="relojes" class="section-title">Ecosistema Wearables</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="img/prod-14052021135013-celular-xiaomi-redmi-note-8-pro-6gb-128gb-azul-gris-deta.jpg" alt="Xiaomi Watch S5">
+            <div class="info">
+                <span class="category">Premium Watch</span>
+                <h3>Xiaomi Watch S5</h3>
+                <p>Bisel intercambiable y HyperOS integrado.</p>
+                <span class="price">$199.00</span>
+                <button class="btn-buy">Ver Detalles</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="img/w=1500,h=1500,fit=cover.webp" alt="Xiaomi Watch 2 Pro">
+            <div class="info">
+                <span class="category">Google WearOS</span>
+                <h3>Xiaomi Watch 2 Pro</h3>
+                <p>Con Play Store, Google Maps y LTE opcional.</p>
+                <span class="price">$249.00</span>
+                <button class="btn-buy">Ver Detalles</button>
+            </div>
+        </div>
+        <div class="card">
+            <img src="img/Xiaomi-Redmi-13.webp" alt="Redmi Watch 4">
+            <div class="info">
+                <span class="category">Económico</span>
+                <h3>Redmi Watch 4</h3>
+                <p>Pantalla AMOLED gigante y 20 días de batería.</p>
+                <span class="price">$105.00</span>
+                <button class="btn-buy">Ver Detalles</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>Xiaomi Store Oficial &copy; 2026 - Trabajando con la última tecnología</p>
+</footer>
+
+</body>
+</html>
